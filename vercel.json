@@ -1,0 +1,1 @@
+{"version":2,"builds":[{"src":"accor-plus-us-market-deck.html","use":"@vercel/static"}],"routes":[{"src":"/","dest":"/accor-plus-us-market-deck.html"}]}
